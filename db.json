@@ -1,0 +1,11 @@
+{
+  "INFORMACOES_PACIENTE": [
+    {
+      "id": 1,
+      "nomePaciente": "José Rodrigues Silva",
+      "dt_nasc": "17/02/1983",
+      "cpf": "123.456.147-01",
+      "diagnostico": "Paciente apresenta tosse persistente há mais de 3 meses, hemoptise, perda de peso significativa e dor torácica. Exame de imagem (tomografia) evidenciou massa pulmonar no lobo superior direito, confirmada por biópsia como carcinoma de células não pequenas."
+    }
+  ]
+}
